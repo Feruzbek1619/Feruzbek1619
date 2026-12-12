@@ -18,13 +18,14 @@ Figma, Unity 6, Flutter, Nuxt, React, Astro, Django, PostgreSQL, Claude Code.
 
 Personal:
 
+[![Telegram ustozferuz](https://img.shields.io/badge/Telegram-ustozferuz-17337a?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ustozferuz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-17337a?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/feruzbek-otaqulov-a77213224/)
 [![Instagram ustozferuz](https://img.shields.io/badge/Instagram-ustozferuz-17337a?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ustozferuz/)
 [![YouTube Ustoz Feruz](https://img.shields.io/badge/YouTube-Ustoz_Feruz-17337a?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@ustozferuz)
 
 Studio and games:
 
-[![Telegram](https://img.shields.io/badge/Telegram-17337a?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Dastacreative)
+[![Telegram studio](https://img.shields.io/badge/Telegram-Dastacreative-17337a?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Dastacreative)
 [![Behance](https://img.shields.io/badge/Behance-17337a?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/dastacreative)
 [![Instagram studio](https://img.shields.io/badge/Instagram-dasta.uz-17337a?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dasta.uz/)
 [![Instagram games](https://img.shields.io/badge/Instagram-dastagame-17337a?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dastagame/)
