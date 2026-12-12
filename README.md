@@ -2,13 +2,16 @@
 
 Product designer and founder of **[Dasta Creative](https://dastacreative.uz)**, a studio from Uzbekistan that builds mobile games and web products for Central Asia and beyond.
 
-I design every product myself in Figma and direct AI coding agents through written engineering standards: a design-engineering protocol with a 12-gate verification bar, a mobile game engineering standard (5 ms frame budget, save integrity, lifecycle), and logic-first rules for game design. The agents write the code; the standards keep it from looking generated.
+I design every product myself in Figma and direct AI coding agents through written engineering standards: a [design-engineering protocol](https://github.com/Feruzbek1619/ustozferuz) with a 12-gate verification bar, a [mobile game engineering standard](https://github.com/Feruzbek1619/craftrix-game-kit) (5 ms frame budget, save integrity, lifecycle), and logic-first rules for game design. The agents write the code; the standards keep it from looking generated.
 
 **What I ship**
 
 - **Mobile games** - 20 games and apps published under [Dasta Creative on Google Play](https://play.google.com/store/apps/developer?id=Dasta+Creative): 3D puzzle and casual games on Unity 6 (URP) and 2D games and party apps on Flutter, localized into up to 10 languages.
 - **Web products** - corporate sites, a B2B marketplace, a rental SaaS with dashboards, built with Nuxt, React, Astro and Django.
-- **Open source** - [Tilmoch](https://github.com/Feruzbek1619/tilmoch): localization skills for AI agents in Russian, Uzbek (Latin and Cyrillic), Kazakh, Karakalpak, Kyrgyz and Tajik. If you speak one of these languages, reviewing ten glossary rows is a perfect first pull request.
+- **Open source** - three skill kits for AI coding agents, built from the rules my studio ships with:
+  - [UstozFeruz](https://github.com/Feruzbek1619/ustozferuz): a strict design teacher. Taste rules that remove the generated look, references first, real assets, a 12-gate verification bar and `slop-lint`.
+  - [Tilmoch](https://github.com/Feruzbek1619/tilmoch): localization into Russian, Uzbek (Latin and Cyrillic), Kazakh, Karakalpak, Kyrgyz and Tajik. If you speak one of these languages, reviewing ten glossary rows is a perfect first pull request.
+  - [Craftrix Game Kit](https://github.com/Feruzbek1619/craftrix-game-kit): how a small studio ships mobile games with agents. Game logic first, screen checks, fair ads, retention, Google Play release.
 
 **Stack**
 
